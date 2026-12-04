@@ -23,18 +23,18 @@
       <h3>✦ LINKS</h3>
 
       <p>
-        <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">github</a>
+        <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">tree</a>
         &nbsp; / &nbsp;
-        <a href="">pinterest</a>
+        <a href="https://discord.com/users/1101274283289882767">discord</a>
         &nbsp; / &nbsp;
-        <a href="YOUR_LINK_HERE">other</a>
+        <a href="https://www.tiktok.com/@makarovsdove?is_from_webapp=1&sender_device=pc">tiktok</a>
       </p>
 
       <br>
 
       <sub>━━━━━━━━━━━━━━━━</sub>
       <br>
-      <sub>✧ thanks for visiting</sub>
+      <sub>✧ thanks for reading</sub>
     </td>
   </tr>
 </table>
