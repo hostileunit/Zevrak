@@ -4,7 +4,7 @@
   <tr>
     <!-- LEFT: AVATAR -->
     <td width="38%" align="center">
-      <img src="" width="170">
+      <img src="images/makarov1.jpg" width="170">
       <br><br>
       <sub>♡ welcome</sub>
     </td>
@@ -23,9 +23,9 @@
       <h3>✦ LINKS</h3>
 
       <p>
-        <a href="YOUR_LINK_HERE">github</a>
+        <a href="https://colormytree.me/2026/01M918HAK3THYX3H2FT6KME55S">github</a>
         &nbsp; / &nbsp;
-        <a href="YOUR_LINK_HERE">pinterest</a>
+        <a href="">pinterest</a>
         &nbsp; / &nbsp;
         <a href="YOUR_LINK_HERE">other</a>
       </p>
@@ -42,7 +42,7 @@
 <br>
 
 <p align="center">
-  <img src="images/profile.png" width="400">
+  <img src="images/makarov2.jpg" width="400">
 </p>
 
 <p align="center">
